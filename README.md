@@ -1,3 +1,23 @@
+<!-- rk-archival-hero -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.svg" />
+    <img alt="ry@nOS 4.1 for R36S — C++17 & SDL3 Handheld Launcher" src="assets/readme/banner-light.svg" width="100%" />
+  </picture>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-ry%40nOS%204.1-9b4b22.svg?style=flat-square" alt="ry@nOS 4.1" /> <img src="https://img.shields.io/badge/Stack-C%2B%2B17%20%2B%20SDL3-254032.svg?style=flat-square" alt="C++17 + SDL3" /> <img src="https://img.shields.io/badge/Host%20Checks-45%2F45%20Passing-4d7c0f.svg?style=flat-square" alt="45/45 Checks" />
+</p>
+<p align="center">
+  <a href="https://ryan-khan.github.io/"><strong>Portfolio &amp; Live Trials</strong></a> &middot; <a href="https://github.com/Ryan-Khan"><strong>@Ryan-Khan</strong></a>
+</p>
+<p align="center">
+  <img src="assets/readme/preview.webp" alt="R36S ry@nOS 4.1 PixelPop Home and Favorites UI" width="92%" style="border-radius:10px;" />
+</p>
+
+---
+
 # ry@nOS 4.1 for R36S
 
 A handheld game launcher built in C++17 with SDL3. This update brings the theme collection, game library and control center together on the R36S's 640 × 480 display.
