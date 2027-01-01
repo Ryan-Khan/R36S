@@ -1,0 +1,10 @@
+[[workload]]
+name = "unit-tests"
+run = ["/tmp/ryanos_unit"]
+
+[checks]
+build = ["g++", "-std=c++17", "-O2", "-Isrc", "-Ithird_party", "tests/test_ryanos.cpp", "src/catalog.cpp", "src/geom.cpp", "-o", "/tmp/ryanos_unit"]
+
+[proof]
+runs = 7
+min_gain = "3%"

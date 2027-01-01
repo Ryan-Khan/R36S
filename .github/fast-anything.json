@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "runs": 5,
+  "timeout": 60,
+  "build": ["g++", "-std=c++17", "-O2", "-Isrc", "-Ithird_party", "tests/test_ryanos.cpp", "src/catalog.cpp", "src/geom.cpp", "-o", "/tmp/ryanos_unit"],
+  "workloads": [
+    {
+      "id": "unit-tests",
+      "run": ["/tmp/ryanos_unit"],
+      "maxIncreasePercent": { "time": 25, "memory": 25 }
+    }
+  ]
+}
